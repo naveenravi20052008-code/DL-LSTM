@@ -37,27 +37,27 @@ from torch.utils.data import Dataset, DataLoader
 
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 
-# Update this path if your dataset is stored elsewhere.
+## Update this path if your dataset is stored elsewhere.
 DATA_PATH = r"D:\ner_dataset.csv"
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 print(f"Using device: {device}")
 
-# Load and fill sentence labels down rows where needed.
+## Load and fill sentence labels down rows where needed.
 data = pd.read_csv(DATA_PATH, encoding="latin1").ffill()
 
 required_columns = {"Sentence #", "Word", "Tag"}
 if not required_columns.issubset(data.columns):
     raise ValueError(f"CSV must contain these columns: {required_columns}")
 
-# Build sentences as lists of (word, tag) pairs.
+## Build sentences as lists of (word, tag) pairs.
 sentences = (
     data.groupby("Sentence #")[["Word", "Tag"]]
     .apply(lambda group: list(zip(group["Word"], group["Tag"])))
     .tolist()
 )
 
-# Create vocabularies. Index 0 is reserved for unknown words.
+## Create vocabularies. Index 0 is reserved for unknown words.
 PAD_WORD = "ENDPAD"
 PAD_TAG = "PAD"
 UNKNOWN_WORD = "UNK"
@@ -265,7 +265,7 @@ plt.grid(True)
 plt.tight_layout()
 plt.show()
 
-# Display predictions for one test sentence, if available.
+## Display predictions for one test sentence, if available.
 if len(X_test) > 0:
     sample_index = min(125, len(X_test) - 1)
 
