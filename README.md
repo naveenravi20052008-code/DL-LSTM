@@ -296,12 +296,11 @@ if len(X_test) > 0:
 
 ### OUTPUT
 
-<img width="886" height="682" alt="Screenshot 2026-11-30 104903" src="https://github.com/user-
-attachments/assets/c6049b50-379a-47f5-964f-5b7135efea0c" />
 
+<img width="886" height="682" alt="Screenshot 2026-11-30 104903" src="https://github.com/user-attachments/assets/9bf62217-4d50-41a7-8856-465584bd2a66" />
 
-<img width="480" height="647" alt="Screenshot 2026-11-30 104911" src="https://github.com/user-
-attachments/assets/7af2c539-d062-4e2a-b565-43fb5f6f6bf8" />
+<img width="480" height="647" alt="Screenshot 2026-11-30 104911" src="https://github.com/user-attachments/assets/35f57c4e-1740-473a-bac8-6dfcc83a8a06" />
+
 
 ## Loss Vs Epoch Plot
 
