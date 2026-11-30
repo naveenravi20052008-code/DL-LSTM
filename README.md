@@ -3,8 +3,6 @@
 ## AIM
 To develop an LSTM-based model for recognizing the named entities in the text.
 
-## Problem Statement and Dataset
-
 
 ## DESIGN STEPS
 
@@ -302,12 +300,8 @@ if len(X_test) > 0:
 <img width="480" height="647" alt="Screenshot 2026-11-30 104911" src="https://github.com/user-attachments/assets/35f57c4e-1740-473a-bac8-6dfcc83a8a06" />
 
 
-## Loss Vs Epoch Plot
-
-Include your plot here
-
-### Sample Text Prediction
-Include your sample text prediction here
 
 ## RESULT
-Include your result here
+Thus, an LSTM-based model for recognizing the named entities in the text has been developed successfully.
+
+
