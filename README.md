@@ -81,7 +81,7 @@ print("Unique words in corpus:", data["Word"].nunique())
 print("Unique tags in corpus:", data["Tag"].nunique())
 print("Tags:", [tag for tag in tags if tag != PAD_TAG])
 
-# Convert sentences to IDs and truncate to a fixed maximum length.
+## Convert sentences to IDs and truncate to a fixed maximum length.
 max_len = 50
 X = [
     [word2idx.get(word, word2idx[UNKNOWN_WORD]) for word, tag in sentence][:max_len]
